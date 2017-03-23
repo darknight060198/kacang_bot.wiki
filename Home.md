@@ -1,5 +1,5 @@
-## ## ## Format
-### ### ### !command [optional argument] [multiple | choice | argument] <required argument>
+Format
+!command [optional argument] [multiple | choice | argument] <required argument>
 
 Basic description of what the command does. Additional information may be provided.
 
@@ -9,8 +9,8 @@ When using arguments, do not include the brackets ([ ] or < >). These are for in
 
 Note: Possible exception or caveat that the user should take note of when using the command. For example: !command is not a real command, just a place holder to demonstrate the command format. Users should also note that if they have changed the command prefix, that their commands will start with that instead of ! (Ex. >help, >play, >id)
 
-## ## ## Commands
-### ### ### !help [command]
+Commands
+!help [command]
 
 Prints a basic list of commands, or info on a command if [command] is specified. Also links back to this page.
 Arguments:
